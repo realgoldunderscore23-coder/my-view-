@@ -1,0 +1,3 @@
+npx create-expo-app TikTokClone
+cd TikTokClone
+npx expo install expo-av expo-linear-gradient @expo/vector-icons
